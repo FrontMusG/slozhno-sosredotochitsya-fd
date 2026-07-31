@@ -52,15 +52,15 @@
 }
 
 .corner--top-right::before {
-  top: 0;
-  right: 0;
+  top: 11px;
+  right: 7px;
   border-top: 1px solid #ff0070;
   border-right: 1px solid #ff0070;
 }
 
 .corner--bottom-left::after {
-  bottom: 0;
-  left: 0;
+  bottom: 82px;
+  left: 13px;
   border-bottom: 1px solid #ff0070;
   border-left: 1px solid #ff0070;
 }
@@ -95,7 +95,7 @@
   color: #db00ff;
   font-weight: 700;
   font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
-  line-height: 1;
+  line-height: 83%;
   text-shadow: 4px 4px 0px rgba(255, 0, 112, 1);
 }
 
