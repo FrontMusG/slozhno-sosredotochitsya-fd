@@ -1,3 +1,19 @@
-.header__theme-menu-button_active:active {
-  border: 1px solid #ff0070;
+.header__theme-menu-button {
+  padding-right: 13px;
+  padding-left: 13px;
+}
+
+.header__theme-menu-button:not(.header__theme-menu-button_active):hover {
+  border: 1px solid #ff007066;
+}
+
+.header__theme-menu-button:not(
+    .header__theme-menu-button_active
+  ):focus-visible {
+  border-bottom: 1px solid var(--accent-color);
+}
+
+.header__theme-menu-button_active {
+  border: 1px solid var(--accent-color);
+  pointer-events: none;
 }

@@ -1,10 +1,12 @@
 :root {
-  --page-bg: url(../images/cover-image.png);
+  --page-bg: url(../images/cover-image-dark.png);
   --accent-color: #ff0070;
   --accent-font-weight: 700;
   --title-color: #000028;
-  --subtitle-font-size: 18px;
-  --subtitle-font-weight: 400;
+  --font-size: 18px;
+  --font-weight: 400;
   --text-color: #f1b2ce;
   --template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  --text-shadow: 4px 4px 0 #ff0070;
+  --font-mono-line-height: 1.3;
 }
