@@ -1,7 +1,6 @@
 /* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
 
 .page {
-  background-color: #000028;
   /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
   background-image: var(--page-bg);
   background-repeat: no-repeat;
@@ -10,14 +9,120 @@
   background-attachment: fixed;
 }
 
+.header {
+  position: relative;
+  display: grid;
+  grid-template-rows: 1fr min-content 1fr;
+  justify-items: flex-end;
+  align-items: center;
+  min-height: 668px;
+  padding: 10px;
+}
+
+.header__theme-menu-list {
+  display: grid;
+  gap: 14px;
+}
+
+.header__rec-badge {
+  position: absolute;
+  top: 12px;
+  right: 19px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ff0070;
+  font-weight: var(--font-weight);
+  font-size: var(--font-size);
+  text-transform: uppercase;
+}
+
+.header__rec-badge::after {
+  content: '';
+  display: block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  box-shadow: 0 0 4px 2px #ff0070;
+  background-color: #ff0070;
+}
+
+.corner-container::before,
+.corner-container::after {
+  content: '';
+  position: absolute;
+  z-index: 5;
+  width: 24px;
+  height: 24px;
+}
+
+.corner--top-right::before {
+  top: 0;
+  right: 0;
+  border-top: 1px solid #ff0070;
+  border-right: 1px solid #ff0070;
+}
+
+.corner--bottom-left::after {
+  bottom: 0;
+  left: 0;
+  border-bottom: 1px solid #ff0070;
+  border-left: 1px solid #ff0070;
+}
+
+.header__theme-menu-button {
+  outline: none;
+  color: #ff0070;
+  font-family: 'IBM Plex Mono';
+  font-weight: var(--font-weight);
+  font-size: var(--font-size);
+  line-height: 1;
+  text-transform: lowercase;
+  background-color: transparent;
+}
+
+.header__theme-menu-button:not(.header__theme-menu-button_active) {
+  border: none;
+}
+
+.header__title {
+  justify-self: start;
+  align-self: center;
+  color: #db00ff;
+  font-family: 'IBM Plex mono';
+  font-weight: var(--accent-font-weight);
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  line-height: 83%;
+  text-shadow: var(--text-shadow);
+}
+
+.header__description {
+  width: 100%;
+  background-color: #ff0070;
+}
+
+.header__description-text {
+  align-self: center;
+  color: #000028;
+  font-family: 'IBM Plex mono';
+  font-weight: var(--accent-font-weight);
+  font-size: var(--font-size);
+  line-height: var(--font-mono-line-height);
+}
+
 .focus-main {
   padding: 0 10px;
   background-color: #000028;
- }
+}
 
 .concentration-section__title {
   margin-bottom: 20px;
   color: var(--accent-color);
+  font-family: 'IBM Plex mono';
+  font-weight: var(--accent-font-weight);
+  font-size: var(--font-size);
+  line-height: var(--font-mono-line-height);
 }
 
 .focus-main > .concentration-section:first-child .concentration-section__title {
@@ -27,18 +132,28 @@
 .concentration-section__subtitle {
   margin-bottom: 20px;
   color: var(--title-color);
+  font-size: var(--font-size);
+  line-height: var(--font-mono-line-height);
   background-color: var(--accent-color);
 }
 
 .concentration-card__heading {
   margin-bottom: 10px;
   color: var(--title-color);
+  font-family: 'IBM Plex mono';
+  font-weight: var(--accent-font-weight);
+  font-size: var(--font-size);
+  line-height: var(--font-mono-line-height);
   background-color: var(--accent-color);
 }
 
 .concentration-card__text {
   margin-bottom: 20px;
   color: var(--text-color);
+  font-family: 'IBM Plex mono';
+  font-weight: var(--font-weight);
+  font-size: var(--font-size);
+  line-height: var(--font-mono-line-height);
 }
 
 .concentration-section__grid
@@ -66,11 +181,122 @@
   margin-bottom: 40px;
 }
 
-img {
-  width: 355px;
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
 }
 
 .gallery-container {
   display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 10px;
+}
+
+.gallery-item {
+  width: 100%;
+  height: auto;
+}
+
+.concentration-card__link {
+  --text-shadow: 2px 2px 0 #ff0070;
+  font-weight: var(--font-weight);
+  font-size: var(--font-size);
+  line-height: 100%;
+  text-decoration: none;
+  text-shadow: var(--text-shadow);
+}
+
+.concentration-card__link:hover {
+  border-bottom: 1px solid var(--text-color);
+}
+
+.concentration-card__link:focus-visible {
+  outline: 1px solid #f1b2ce;
+}
+
+.concentration-card__heading--regular {
+  font-weight: var(--font-weight);
+  line-height: var(--font-mono-line-height);
+}
+
+.focus-footer {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  place-items: center;
+  min-height: 667px;
+  padding-right: 14px;
+  padding-left: 14px;
+}
+
+.focus-footer__grid {
+  text-align: center;
+}
+
+.focus-footer__title {
+  color: #db00ff;
+  font-weight: var(--accent-font-weight);
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  line-height: 83%;
+  text-shadow: 2px 2px 0 #ff0070;
+}
+
+.header__decorated-zone::before,
+.header__decorated-zone::after,
+.footer__decorated-zone::before,
+.footer__decorated-zone::after {
+  content: '';
+  position: absolute;
+  z-index: 1;
+}
+
+.footer__decorated-zone::before {
+  top: 10px;
+  right: 10px;
+  border-top: 1px solid red;
+  border-right: 1px solid red;
+  inline-size: 25px;
+  block-size: 25px;
+}
+
+.footer__decorated-zone::after {
+  bottom: 10px;
+  left: 10px;
+  border-bottom: 1px solid red;
+  border-left: 1px solid red;
+  inline-size: 25px;
+  block-size: 25px;
+}
+
+.header__decorated-zone::before {
+  top: 10px;
+  right: 10px;
+  border-top: 1px solid red;
+  border-right: 1px solid red;
+  inline-size: 25px;
+  block-size: 25px;
+}
+
+.header__decorated-zone::after {
+  bottom: 10px;
+  left: 10px;
+  border-bottom: 1px solid red;
+  border-left: 1px solid red;
+  inline-size: 25px;
+  block-size: 25px;
+}
+
+@media (min-width: 769px) {
+  .header {
+    padding: 20px;
+  }
+
+  .header .hero__text {
+    width: 50%;
+  }
+}
+
+@media (min-width: 1024px) {
 }
