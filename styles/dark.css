@@ -9,4 +9,20 @@
     Так стили написанные ниже будут иметь больший вес,
     чем стили в медиазапросе предпочтений пользователя
   */
+  --page-bg: url(../images/cover-image-dark.png);
+  --accent-color: #ff0070;
+  --hover-color: #ff007066;
+  --button-active: #ff0070;
+  --button-color: #ff0070;
+  --header-title-color: #db00ff;
+  --footer-title-color: #db00ff;
+  --card-link-text-shadow: 2px 2px 0 #ff0070;
+  --card-link-hover: #f1b2ce;
+  --card-link-focus-visible: #f1b2ce;
+  --text-bg-color: #ff0070;
+  --corner-color: #ff0070;
+  --title-color: #000028;
+  --text-color: #f1b2ce;
+  --text-shadow: 4px 4px 0 #ff0070;
+  --footer-text-shadow: 2px 2px 0 #ff0070;
 }
