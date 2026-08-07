@@ -6,13 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Сложно сосредоточиться</title>
     <link rel="stylesheet" href="./styles/variables.css" />
-    <link rel="stylesheet" href="./styles/style.css" />
     <link rel="stylesheet" href="./styles/dark.css" />
     <link rel="stylesheet" href="./styles/light.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
     <link rel="stylesheet" href="./styles/button.css" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
-    <link rel="stylesheet" href="./styles/header.css" />
     <meta name="color-scheme" content="dark light" />
     <script src="./scripts/script.js"></script>
     <link rel="icon" href="./images/favicon.ico" sizes="any" />
@@ -106,7 +105,9 @@
           </article>
         </div>
       </section>
-      <section class="concentration-section concentration-section--factors">
+      <section
+        class="concentration-section concentration-section--factors concentration-section--with-grid"
+      >
         <h2 class="concentration-section__title">
           Что снижает концентрацию внимания?
         </h2>
@@ -237,8 +238,8 @@
           </article>
         </div>
       </section>
-      <h3 class="concentration-card__heading">А можно в картинках?</h3>
       <section class="visuals-section visuals-section--gallery">
+        <h3 class="concentration-card__heading">А можно в картинках?</h3>
         <div class="gallery-container">
           <div class="gallery-item gallery-item--sunset">
             <img
@@ -249,18 +250,11 @@
           </div>
 
           <div class="gallery-item gallery-item--dessert">
-            <img
-              src="./images/ice-cream.png"
-              alt="Десерт"
-              loading="lazy"
-            />
+            <img src="./images/ice-cream.png" alt="Десерт" loading="lazy" />
           </div>
 
           <div class="gallery-item gallery-item--cassette">
-            <img 
-            src="./images/tape.png" 
-            alt="Аудиокассета" 
-            loading="lazy" />
+            <img src="./images/tape.png" alt="Аудиокассета" loading="lazy" />
           </div>
 
           <div class="gallery-item gallery-item--books">

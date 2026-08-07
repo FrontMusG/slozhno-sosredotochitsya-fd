@@ -48,3 +48,8 @@ a {
   font-size: inherit;
   line-height: inherit;
 }
+
+.focus-main,
+.focus-footer {
+  background-color: var(--title-color);
+}
