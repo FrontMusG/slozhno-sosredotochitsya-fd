@@ -26,8 +26,8 @@
 }
 
 @media (prefers-color-scheme: light) {
+  
   :root {
-    /* Дублируем только те же переменные, что и выше */
     --button-color: #353430;
     --button-active: #353430;
     --hover-color: #353430;
@@ -42,12 +42,11 @@
     --text-color: #353430;
     --text-shadow: 4px 4px 0 #ff8dcb;
     --page-bg: url(../images/cover-image-light.png);
-
-    /* Остальные стили, только при необходимости */
   }
 }
 
 @media (prefers-color-scheme: light) {
+
   html.theme-auto .header__rec-badge {
     display: none;
   }
